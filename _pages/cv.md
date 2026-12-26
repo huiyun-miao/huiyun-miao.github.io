@@ -13,15 +13,15 @@ redirect_from:
 
 ### Master of Science in Computer Science
 
-**Aalto University, Espoo, Finland** · _Aug 2024 – Present_
+**Aalto University** · Espoo, Finland · _Aug 2024 – Present_
 
 ### Bachelor of Science in Data Science
 
 **Aalto University** · Espoo, Finland · _Aug 2021 – Jun 2024_
 
-- **Graduated with Honors**
-- **Minor:** Economics
+- Graduated with Honors
 - Dean's incentive scholarship
+- Minor: Economics
 
 ### Master of Arts in Interior Architecture
 
